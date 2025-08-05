@@ -1,0 +1,147 @@
+.experience-section {
+  min-height: 100vh;
+  padding: 120px 40px 80px 40px;
+  display: flex;
+  align-items: center;
+  background: #000000;
+}
+
+.experience-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.experience-header {
+  margin-bottom: 60px;
+}
+
+.experience-timeline {
+  position: relative;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 200px 1fr 2px;
+  gap: 40px;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.experience-item:last-child {
+  margin-bottom: 0;
+}
+
+.experience-period {
+  font-size: 12px;
+  color: #00ff88;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding-top: 4px;
+}
+
+.experience-content {
+  padding-right: 20px;
+}
+
+.experience-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.experience-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.experience-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-tag {
+  background: rgba(0, 255, 136, 0.1);
+  color: #00ff88;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+.experience-line {
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    #00ff88 0%,
+    rgba(0, 255, 136, 0.3) 50%,
+    rgba(0, 255, 136, 0.1) 100%
+  );
+  position: relative;
+}
+
+.experience-line::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: -4px;
+  width: 10px;
+  height: 10px;
+  background: #00ff88;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(0, 255, 136, 0.2);
+}
+
+.experience-item:last-child .experience-line {
+  background: linear-gradient(
+    to bottom,
+    #00ff88 0%,
+    rgba(0, 255, 136, 0.1) 50%,
+    transparent 100%
+  );
+}
+
+@media (max-width: 1024px) {
+  .experience-item {
+    grid-template-columns: 150px 1fr 2px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-section {
+    padding: 100px 20px 60px 20px;
+  }
+  
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 40px;
+    padding-left: 20px;
+    border-left: 2px solid rgba(0, 255, 136, 0.3);
+  }
+  
+  .experience-line {
+    display: none;
+  }
+  
+  .experience-period {
+    font-size: 11px;
+  }
+  
+  .experience-title {
+    font-size: 18px;
+  }
+  
+  .experience-description {
+    font-size: 13px;
+  }
+}
