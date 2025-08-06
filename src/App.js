@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { motion, useScroll } from 'framer-motion';
 import './App.css';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
@@ -12,10 +11,7 @@ import ContactSection from './components/ContactSection';
 function App() {
   const [activeSection, setActiveSection] = useState('hero');
   const [hasScrolled, setHasScrolled] = useState(false);
-  const { scrollY } = useScroll();
   
-  // Removed transform values since we no longer need them for the hero image
-
   useEffect(() => {
     const handleScroll = () => {
       const sections = ['hero', 'about', 'experience', 'work', 'contact'];
