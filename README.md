@@ -1,4 +1,4 @@
-# Mark Anderson Portfolio
+# Gurtej S. Basant Portfolio
 
 A modern, responsive portfolio website built with React and Framer Motion, recreating the exact design from the Framer prototype.
 
@@ -20,11 +20,13 @@ A modern, responsive portfolio website built with React and Framer Motion, recre
 ## Getting Started
 
 1. Install dependencies:
+
 ```bash
 npm install
 ```
 
 2. Start the development server:
+
 ```bash
 npm start
 ```
